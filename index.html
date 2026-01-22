@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Document</title>
+</head>
+<body>
+    <header>   
+        <div class="flex w-full justify-between items-center py-2 sm:py-9 px-3 sm:px-7">
+            <img class="sm:w-[120px]" src="./img/logo.svg" alt="">
+        <nav class="hidden sm:flex gap-[20px] items-center text-[#22343D] font-medium">
+            <a class="font-bold" href="/">Product</a>
+            <a class="transition-colors duration-300 hover:text-[#02897A]" href="/">Customers</a>
+            <a class="transition-colors duration-300 hover:text-[#02897A]" href="/">Pricing</a>
+            <a class="transition-colors duration-300 hover:text-[#02897A]" href="/">Resources</a>
+            <button class="border-[1px] text-bold text-4 text-[#173A56] rounded-sm py-[10px] px-[23px] border-[#BCD0E5] bg-white hover:bg-[#02897A] hover:text-white duration-300">Sign In</button>
+            <button class="border-[1px] text-bold text-4 text-white rounded-sm py-[10px] px-[23px] border-[#02897A] bg-[#02897A] hover:text-[#173A56] hover:bg-white duration-300">Sign Up</button>
+          </nav>
+          <button class="sm:hidden">
+            <svg width="28" height="31" viewBox="0 0 28 31" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M3.5 15.5H24.5" stroke="#173A56" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M3.5 7.75H24.5" stroke="#173A56" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M3.5 23.25H24.5" stroke="#173A56" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                
+          </button>
+     </div>
+    </header>
+    <section class="pt-[25px] py-5 px-5 sm:py-9 sm:px-9">
+        <div class="flex flex-col-reverse sm:flex-row">
+            <div class="flex flex-col items-start text-start w-[460px]">
+                <h1 class="font-bold text-[36px] sm:text-[38px] md:text-[40px] text-[#22343D]">Work at the speed
+                    of thought</h1>
+                    <p class="pt-[18px] pb-[22px] text-[18px] text-[#22343D]">
+                        Tools, tutorials, design and innovation experts, all in one place! The most intuitive way to imagine your next user experience.
+                    </p>
+                    <div class="flex gap-[30px]">
+                        <button class="text-white font-bold text-[16px] px-[25px] py-[15px] sm:px-[30px] md:py-[15px] md:px-[41px] border-t-0 border-l-0 border-r-0 border-[1px] border-[#02897A] bg-[#02897A] rounded-sm hover:text-[#02897A] hover:bg-white duration-300">Get started</button>
+                            <button class="text-[#02897A] font-bold md:text-[16px] py-[15px] sm:px-[30px] md:py-[15px] md:px-[41px] rounded-sm duration-300 border-t-0 border-l-0 border-r-0 border-[1px] flex items-center gap-2 hover:bg-[#02897A] hover:text-white">
+                            <svg width="16" height="19" viewBox="0 0 16 19" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path fill-rule="evenodd" clip-rule="evenodd" d="M15.3516 8.19005C16.091 8.62504 16.091 9.69442 15.3516 10.1294L1.6954 18.1624C0.945435 18.6036 0 18.0629 0 17.1928V1.1267C0 0.256605 0.945435 -0.284133 1.6954 0.157022L15.3516 8.19005Z" fill="#02897A"/>
+                                </svg>
+                                Watch the Video
+                        </button>
+                    </div>
+            </div>
+            
+            <img class="w-[3338px] md:w-[600px] sm:w-[350px]" src="./img/social-media/amico.png">
+        </div>
+    </section>
+    <section class="pt-[25px] sm:py-9 py-5 px-5 sm:px-9">
+        <h2 class="text-[#22343D] font-bold text-[32px] pt-[114px] pb-[57px] mx-auto text-center">Product  was Built Specifically for You</h2>
+        <div class="flex flex-col sm:flex-row sm:flex-wrap sm:justify-between gap-[20px] pb-9">
+
+            <div class="flex flex-col text-center items-center mx-auto md:text-start md:items-start">
+                <div class="text-center items-center flex justify-center sm:text-start bg-[#02897A] rounded-full w-[50px] h-[50px]">
+                    <svg width="11" height="17" viewBox="0 0 11 17" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10.1161 9.31251L0.973214 0.169651C0.866071 0.0535793 0.723214 7.62939e-06 0.571429 7.62939e-06C0.5 7.62939e-06 0.419643 0.0178652 0.357143 0.044651C0.142857 0.133937 0 0.339293 0 0.571437V14C0 14.2322 0.142857 14.4375 0.357143 14.5268C0.419643 14.5536 0.5 14.5714 0.571429 14.5714C0.723214 14.5714 0.866071 14.5089 0.973214 14.4018L3.75893 11.6161L5.46429 15.6518C5.58929 15.9375 5.91964 16.0804 6.21429 15.9554L7.79464 15.2857C8.08036 15.1607 8.22322 14.8304 8.09822 14.5357L6.30357 10.2857H9.71429C9.94643 10.2857 10.1518 10.1429 10.2411 9.92858C10.3304 9.72322 10.2857 9.47322 10.1161 9.31251Z" fill="white"/>
+                        </svg>
+                </div>
+                <h2 class="font-semibold text-[18px] md:text-[22px] text-[#22343D] pt-[30px] pb-[12px]">First click tests</h2>
+                <p class="text-[16px] pb-[37px] text[#22343D]">While most people enjoy casino gambling,</p>
+            </div>
+
+            <div class="flex flex-col text-center items-center mx-auto  md:text-start md:items-start">
+                <div class="text-center items-center flex justify-center bg-[#4D8DFF] rounded-full w-[50px] h-[50px]">
+                    <svg width="18" height="14" viewBox="0 0 18 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9.48214 4.90177L10.6518 5.44641L12.3929 4.92855V3.71427C12.3929 1.65177 10.6518 -1.81198e-05 8.57143 -1.81198e-05C6.5 -1.81198e-05 4.75 1.64284 4.75 3.68748V9.2232C4.75 9.73213 4.33929 10.1339 3.83929 10.1339C3.33929 10.1339 2.92857 9.73213 2.92857 9.2232V6.88391H0C0 9.23213 0 9.25891 0 9.25891C0 11.375 1.71429 13.0893 3.83036 13.0893C5.92857 13.0893 7.66071 11.4018 7.66071 9.31248V3.8482C7.66071 3.3482 8.07143 2.93748 8.57143 2.93748C9.07143 2.93748 9.48214 3.3482 9.48214 3.8482V4.90177ZM14.2143 6.88391V9.33927C14.2143 9.83927 13.8036 10.2411 13.3036 10.2411C12.8036 10.2411 12.3929 9.83927 12.3929 9.33927V6.92855L10.6518 7.44641L9.48214 6.90177V9.29463C9.48214 11.3928 11.2054 13.0893 13.3125 13.0893C15.4286 13.0893 17.1429 11.375 17.1429 9.25891C17.1429 9.25891 17.1429 9.23213 17.1429 6.88391H14.2143Z" fill="white"/>
+</svg>
+
+                </div>
+                <h2 class="font-semibold text-[22px] text-[#22343D] pt-[30px] pb-[12px]">Design surveys</h2>
+                <p class="text-[16px] text[#22343D] pb-[37px]">Sports betting, lottery and bingo playing for the fun</p>
+            </div>
+
+            <div class="flex flex-col text-center items-center mx-auto  md:text-start md:items-start">
+                <div class="text-center items-center flex justify-center bg-[#740A76] rounded-full w-[50px] h-[50px]">
+                    <svg width="16" height="14" viewBox="0 0 16 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M8 13.7143C8.14286 13.7143 8.28572 13.6607 8.39286 13.5536L13.9554 8.19641C14.0357 8.11605 16 6.32141 16 4.17855C16 1.56248 14.4018 -1.81198e-05 11.7321 -1.81198e-05C10.1696 -1.81198e-05 8.70536 1.23213 8 1.92855C7.29464 1.23213 5.83036 -1.81198e-05 4.26786 -1.81198e-05C1.59821 -1.81198e-05 0 1.56248 0 4.17855C0 6.32141 1.96429 8.11605 2.03571 8.17855L7.60714 13.5536C7.71429 13.6607 7.85714 13.7143 8 13.7143Z" fill="white"/>
+                        </svg>
+                        
+                </div>
+                <h2 class="font-semibold text-[22px] text-[#22343D] pt-[30px] pb-[12px]">Preference tests</h2>
+                <p class="text-[16px] pb-[37px] text[#22343D]">The Myspace page defines the individual.</p>
+            </div>
+
+            <div class="flex flex-col text-center items-center mx-auto md:text-start md:items-start">
+                <div class="text-center items-center flex justify-center bg-[#F03E3D] rounded-full w-[50px] h-[50px]">
+                    <svg width="14" height="16" viewBox="0 0 14 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12.5714 1.14287H13.4286C13.5893 1.14287 13.7143 1.01787 13.7143 0.857151V0.285723C13.7143 0.125009 13.5893 7.62939e-06 13.4286 7.62939e-06H0.285714C0.125 7.62939e-06 0 0.125009 0 0.285723V0.857151C0 1.01787 0.125 1.14287 0.285714 1.14287H1.14286C1.14286 4.44644 2.72321 6.83929 4.47321 8.00001C2.72321 9.16072 1.14286 11.5536 1.14286 14.8572H0.285714C0.125 14.8572 0 14.9822 0 15.1429V15.7143C0 15.875 0.125 16 0.285714 16H13.4286C13.5893 16 13.7143 15.875 13.7143 15.7143V15.1429C13.7143 14.9822 13.5893 14.8572 13.4286 14.8572H12.5714C12.5714 11.5536 10.9911 9.16072 9.24107 8.00001C10.9911 6.83929 12.5714 4.44644 12.5714 1.14287ZM11.4286 1.14287C11.4286 2.44644 11.1339 3.59822 10.6696 4.57144H3.04464C2.58036 3.59822 2.28571 2.44644 2.28571 1.14287H11.4286ZM10.9196 12H2.79464C3.45536 10.2768 4.64286 9.05358 5.83036 8.57144H7.88393C9.07143 9.05358 10.2589 10.2768 10.9196 12Z" fill="white"/>
+                        </svg>
+                        
+                </div>
+                <h2 class="font-semibold text-[22px] text-[#22343D] pt-[30px] pb-[12px]">Five second tests</h2>
+                <p class="text-[16px] pb-[37px] text[#22343D]">Personal choices and the overall personality of the person. </p>
+            </div>
+        </div>
+        <button class="md:text-center md:items-center mx-auto flex mt-[15px] text-white font-bold text-[13px] md:text-4 px-[32px] py-[15px] md:px-[41px] border-[1px] border-[#02897A] bg-[#02897A] rounded-sm  hover:text-[#02897A] hover:bg-white duration-300">SIGN UP NOW</button>
+    </section>
+    <section class="s:pt-[240px] pt-[100px] px-5 py-5 sm:py-9 sm:px-9">
+        <div class="flex flex-col-reverse sm:justify-between sm:flex-row text-center items-center">
+            <div class="text-start flex flex-col w-[500px]">
+                <p class="font-semibold text-[16px] text-[#22343D]">Effortless Validation for</p>
+                <h2 class="text-[#22343D] text-[32px] font-bold pt-2 pb-[131px]">Management</h2>
+                <h3 class="font-semibold text-4 text-[#22343D] pb-3">Accessory makers</h3>
+                <p class="pb-[25px] text-4 text-[#22343D]">While most people enjoy casino gambling, sports betting, lottery and bingo playing for the fun</p>
+                <h3 class="font-semibold text-4 text-[#22343D] pb-3">Alterationists</h3>
+                <p class="pb-[25px] text-4 text-[#22343D]">If you are looking for a new way to promote your business that won’t cost you more money, </p>
+            </div>
+            <img class="w-[350px] md:[455px] sm:w-[420px]" src="./img/amico.png" alt="">
+        </div>
+    </section>
+    <section class="pt-[100px] w-full pt-[25px] py-9 px-9 ">
+        <!-- <div class="flex-col md:flex text-center items-center gap-[94px]"> -->
+            <div class="flex flex-col md:flex-row items-center gap-[94px]">
+            <img class="sm:w-[440px] md:w-[543px] pb-[40px]" src="./img/search-engines/amico.png" alt="">
+            <div class="flex flex-col">
+                <p class="font-semibold text-[16px] text-[#22343D]">Easier decision making for</p>
+                <h2 class="text-[#22343D] text-[32px] font-bold pt-[8px] pb-[23px]">Customer Support</h2>
+                <p class="pb-[30px] text-start text-[14px] md:text-4 text-[#22343D]">The Myspace page defines the individual, his or her characteristics, traits, personal choices and the overall personality of the person. </p>
+                <div class="flex gap-[30px]">
+                    <div class="flex items-center justify-center px-[10px] text-center w-[35px] h-[35px] rounded-lg bg-[#FF9900]">
+                        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M15.7657 0.239312C15.4533 -0.0797705 14.9468 -0.0797705 14.6343 0.239312L5.04982 10.0277L1.3657 6.26526C1.0533 5.94618 0.546796 5.94621 0.234328 6.26526C-0.0781093 6.58431 -0.0781093 7.10159 0.234328 7.42067L4.48414 11.7608C4.79645 12.0798 5.30332 12.0796 5.61551 11.7608L15.7657 1.39475C16.0781 1.0757 16.0781 0.558394 15.7657 0.239312Z" fill="white"/>
+                            </svg>                            
+                    </div>
+                    <p class="text-start text-[15px] text-[#22343D] pb-[30px]">Never worry about overpaying for your energy again. </p>
+                </div>
+                <div class="flex gap-[30px]">
+                    <div class="flex items-center px-[10px] justify-center text-center w-[35px] h-[35px] rounded-lg bg-[#F03E3D]">
+                        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M15.7657 0.239312C15.4533 -0.0797705 14.9468 -0.0797705 14.6343 0.239312L5.04982 10.0277L1.3657 6.26526C1.0533 5.94618 0.546796 5.94621 0.234328 6.26526C-0.0781093 6.58431 -0.0781093 7.10159 0.234328 7.42067L4.48414 11.7608C4.79645 12.0798 5.30332 12.0796 5.61551 11.7608L15.7657 1.39475C16.0781 1.0757 16.0781 0.558394 15.7657 0.239312Z" fill="white"/>
+                            </svg>                            
+                    </div>
+                    <p class="text-[15px] md:text-4 text-start text-[#22343D] pb-[30px]">We will only switch you to energy companies that we trust and will treat you right</p>
+                </div>
+                <div class="flex gap-[30px]">
+                    <div class="flex items-center px-[10px] justify-center text-center w-[35px] h-[35px] rounded-lg bg-[#4D8DFF]">
+                        <svg width="16" height="12" viewBox="0 0 16 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M15.7657 0.239312C15.4533 -0.0797705 14.9468 -0.0797705 14.6343 0.239312L5.04982 10.0277L1.3657 6.26526C1.0533 5.94618 0.546796 5.94621 0.234328 6.26526C-0.0781093 6.58431 -0.0781093 7.10159 0.234328 7.42067L4.48414 11.7608C4.79645 12.0798 5.30332 12.0796 5.61551 11.7608L15.7657 1.39475C16.0781 1.0757 16.0781 0.558394 15.7657 0.239312Z" fill="white"/>
+                            </svg>                            
+                    </div>
+                    <p class="text-[15px] md:text-4 text-[#22343D]">We track the markets daily and know where the savings are.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="pt-[240px] pt-[25px] py-9 px-9">
+        <div class="flex flex-col-reverse sm:flex-row sm:justify-between sm:items-center gap-[80px]">
+            <div class="text-start flex flex-col w-[500px]">
+                <p class="font-semibold text-[16px] text-[#22343D]">Optimisation for</p>
+                <h2 class="text-[#22343D] text-[32px] font-bold pt-2">Collaborative</h2>
+                <p class="text-[16px] text-[#22343D] pt-[22px] pb-[30px]">Few would argue that, despite the advancements of feminism over the past three decades, women still face a double standard when it comes to their behavior. </p>
+                <h3 class="font-semibold text-4 text-[#22343D] pb-3">Accessory makers</h3>
+                <p class="pb-[25px] text-4 text-[#22343D]">While most people enjoy casino gambling, sports betting, lottery and bingo playing for the fun</p>
+                <h3 class="font-semibold text-4 text-[#22343D] pb-3">Alterationists</h3>
+                <p class="pb-[25px] text-4 text-[#22343D]">If you are looking for a new way to promote your business that won’t cost you more money, </p>
+            </div>
+            <img class="md:w-[540px] w-[450px]" src="./img/image-folder/amico.png" alt="">
+        </div>
+    </section>
+
+    <section class="md:pt-[203px] sm:pt-[100px] p-5 md:p-9 bg-[#EDEDED]">
+        <h1 class="font-bold text-[32px] text-[#22343D] text-center items-center">Quick & Easy Process</h1>
+        <p class="font-normal text-[16px] text-[#22343D] pt-[16px] pb-[32px] text-center items-center">Do you require some help for your project: Conception workshop,
+            prototyping, marketing strategy, landing page, Ux/UI?</p>
+            <div class="flex flex-col sm:flex-row md:justify-between md:gap-[20px]">
+                <div class="flex flex-col">
+                    <div class="flex gap-[16px] pb-[10px]">
+                        <img class="md:w-[98px] sm:w-[80px]" src="./img/character1.svg" alt="">
+                        <div class="relative text-center items-center justify-center flex ">
+                        <img src="./img/character1text.png" alt="">
+                        <p class="absolute text-center sm:text-[15px] items-center justify-center flex">I can take care of your pitch</p>
+                    </div>
+                    </div>
+
+                    <div class="flex gap-[16px] py-[24px]">
+                      <div class="relative text-center items-center justify-center flex ">
+                        <img src="./img/character1text.png" alt="">
+                        <p class="absolute text-center sm:text-[15px] items-center justify-center flex">I can design you website</p>
+                    </div>
+                    <img class="md:w-[98px] sm:w-[80px]" src="./img/chara.svg" alt="">
+                    </div>
+                </div>
+                <div class="flex flex-col pb-[20px]">
+                     <div class="flex gap-[16px]">
+                    <div class="relative text-center items-center justify-center flex ">
+                      <img src="./img/character1text.png" alt="">
+                      <p class="absolute sm:text-[15px] text-center items-center justify-center flex">I can prototype your app</p>
+                  </div>
+                  <img class="md:w-[98px]" src="./img/Avator.svg" alt="">
+                  </div>
+
+                <div class="flex gap-[16px] py-[24px]">
+                    <img class="md:w-[98px] sm:w-[80px]" src="./img/character4.svg" alt="">
+                    <div class="relative text-center items-center justify-center flex ">
+                        <img src="./img/character1text.png" alt="">
+                        <p class="absolute text-center sm:text-[15px] items-center justify-center flex">I can help marketing strategy</p>
+                    </div>
+                </div>
+                </div>
+               
+              </div>
+            </div>
+            <button class=" text-white font-bold text-4 py-[15px] px-[41px]  hover:text-[#02897A] hover:bg-white duration-300 border-[1px] border-[#02897A] bg-[#02897A] mt-[48px] flex text-center mx-auto items-center rounded-sm">Contact our expert</button>
+    </section>
+
+
+    <section class="pt-[150px] py-9 px-9">
+        <h1 class="font-bold text-[34px] text-[#22343D] text-start items-start">Contents Strategies</h1>
+        <p class="text-[16px] text-[#22343D] text-start items-start pt-[8px]">We focus on ergonomics and meeting you where you work. It's only a keystroke away. </p>
+        <div class="flex flex-col sm:flex-row gap-[32px] justify-between">
+            <div class="border-[1px] border-[#DEDEDE] rounded-sm md:w-[348px] mt-[33px]">
+                <img src="./img/strategies1.png" alt="">
+                <div class="flex flex-col p-[24px]">
+                    <p class="sm:text-[11px] text-[#22343D]">By <span class="text-[#22343D] font-bold"> Wahid Ari </span>|  03 March 2019</p>
+                    <h2 class="font-bold sm:text-[17px] md:text-[24px]">Increasing Prosperity With Positive Thinking</h2>
+                </div>
+            </div>
+            <div class="border-[1px] border-[#DEDEDE] rounded-sm w-[348px] mt-[33px]">
+                <img src="./img/strategies1.png" alt="">
+                <div class="flex flex-col p-[24px]">
+                    <p class="text-[#22343D] sm:text-[11px]">By<span class="text-[#22343D] font-bold"> Wahid Ari </span>|  03 March 2019</p>
+                    <h2 class="font-bold text-[24px]">Increasing Prosperity With Positive Thinking</h2>
+                </div>
+            </div>
+            <div class="border-[1px] border-[#DEDEDE] rounded-sm w-[348px] mt-[33px]">
+                <img src="./img/strategies1.png" alt="">
+                <div class="flex flex-col p-[24px]">
+                    <p class="text-[#22343D] sm:text-[11px]">By <span class="text-[#22343D] font-bold"> Wahid Ari </span>|  03 March 2019</p>
+                    <h2 class="font-bold text-[24px]">Increasing Prosperity With Positive Thinking</h2>
+                </div>
+            </div>
+        </div>
+        <div class="hidden sm:flex sm:justify-center sm:text-center sm:items-center sm:mx-auto sm:gap-[16px] sm:pt-[32px]">
+            <div class="bg-[#EFEFEF] rounded-full w-[16px] h-[16px]"></div>
+            <div class="bg-[#02897A] rounded-full w-[16px] h-[16px]"></div>
+            <div class="bg-[#EFEFEF] rounded-full w-[16px] h-[16px]"></div>
+        </div>
+    </section>
+    <section class="pt-[150px] py-9 px-9">
+        <h2 class="font-bold text-[34px] text-center mx-auto items-center justify-center flex text-[#22343D] pb-[8px]">Price Table</h2>
+        <p class=" text-center mx-auto items-center flex justify-center text-[#22343D] pb-[50px]">We offer competitive price</p>
+        <div class="flex flex-col sm:flex-row gap-[32px] justify-between">
+
+            <div class="my-[30px] group border-none border-[#AFAFAF] rounded-md hover:bg-[#02897A] duration-300 inset-shadow-sm shadow-md">
+                <div class="flex flex-col py-[15px] md:py-[24px] px-[60px] md:px-[75px] text-center items-center justify-between">
+                    <h3 class="group-hover:text-white text-[#22343D] text-[24px] font-bold pb-[30px]">Free</h3>
+                    <p class="text-[#22343D] md:pb-[40px] group-hover:text-white pb-[30px]">Brief price description</p>
+                    <div class="flex text-center items-center gap-[8px] md:pb-[40px] pb-[20px]">
+                        <p class="font-bold text-[60px] md:text-[76px] text-[#02897A] group-hover:text-white">0</p>
+                        <div class="flex flex-col text-start items-start">
+                            <p class="font-bold text-[15px] md:text-[24px] text-[#02897A] text-start group-hover:text-white">$</p>
+                            <p class="text-[13px] md:text-[16px] text-[#AFAFAF] group-hover:text-white">Per / month</p>
+                        </div>
+                    </div>
+                    <p class="md:text-[16px] text-[12px] pb-[16px] font-medium group-hover:text-white">Only 2 Operators</p>
+                    <p class="md:text-[16px] text-[12px] pb-[16px] font-medium group-hover:text-white">Notifications</p>
+                    <p class=" md:text-[16px] text-[12px] pb-[38px] font-medium group-hover:text-white">Landing Pages</p>
+                    <button class="font-semibold text-white text-[12px] md:text-[18px] py-[11px] px-[10px] md:px-[18px] rounded-lg bg-[#02897A] group-hover:text-[#02897A] group-hover:bg-white">Order Now</button>
+                </div>
+            </div>
+                <div class="flex mb-[30px] flex-col bg-[#02897A] py-[15px] md:py-[24px] px-[60px] md:px-[75px] text-center items-center justify-between rounded-md inset-shadow-sm shadow-md">
+                    <h3 class="text-white text-[24px] font-bold ">Standard</h3>
+                    <p class="text-white md:pb-[40px]">Brief price description</p>
+                    <div class="flex text-center items-center gap-[8px] md:pb-[40px]">
+                        <p class="font-bold text-[60px] md:text-[76px] text-white">5</p>
+                        <div class="flex flex-col text-start items-start">
+                            <p class="font-bold text-[15px] md:text-[24px] text-white text-start">$</p>
+                            <p class="text-[13px] md:text-[16px] text-start text-white">Per / month</p>
+                        </div>
+                    </div>
+                    <p class="md:text-[16px] text-[12px] pb-[16px] text-white font-medium">Only 2 Operators</p>
+                    <p class="md:text-[16px] text-[12px] pb-[16px] text-white font-medium">Notifications</p>
+                    <p class="md:text-[16px] text-[12px] pb-[38px] text-white font-medium">Landing Pages</p>
+                    <button class="cursor-pointer font-semibold text-[#02897A]  text-[12px] md:text-[18px] py-[11px] px-[10px] md:px-[18px] rounded-lg bg-white">Order Now</button>
+                </div>
+                <div class="group border-[#AFAFAF] rounded-md hover:bg-[#02897A] duration-300 mb-[30px] inset-shadow-sm shadow-md">
+                    <div class="flex flex-col py-[15px] md:py-[24px] px-[60px] md:px-[75px] text-center items-center justify-between">
+                        <h3 class="group-hover:text-white text-[#22343D] text-[24px] pb-[30px] font-bold">Premium</h3>
+                        <p class="text-[#22343D] group-hover:text-white">Brief price description</p>
+                        <div class="flex text-center items-center gap-[8px] pb-[40px] pt-[30px]">
+                            <p class="font-bold text-[60px] md:text-[76px] text-[#02897A] group-hover:text-white">10</p>
+                            <div class="flex flex-col">
+                                <p class="font-bold text-[15px] md:text-[24px] text-[#02897A] text-start group-hover:text-white">$</p>
+                                <p class="text-[13px] md:text-[16px] text-start  text-[#AFAFAF] group-hover:text-white">Per / month</p>
+                            </div>
+                        </div>
+                        <p class="md:text-[16px] text-[12px] pb-[16px] font-medium group-hover:text-white">10+ Operators</p>
+                        <p class="md:text-[16px] text-[12px] pb-[16px] font-medium group-hover:text-white">Notifications</p>
+                        <p class="md:text-[16px] text-[12px] pb-[38px] font-medium group-hover:text-white">Landing Pages</p>
+                        <button class="cursor-pointer font-semibold text-white  text-[12px] md:text-[18px] py-[11px] px-[10px] md:px-[18px] rounded-lg bg-[#02897A] group-hover:text-[#02897A] group-hover:bg-white">Order Now</button>
+                    </div>
+                </div>
+        </div>
+    </section>
+    <section class="pt-[150px] py-9 px-9">
+        <h2 class="font-bold text-[34px] text-center mx-auto items-center justify-center flex text-[#22343D] pb-[8px]">What Clients Say</h2>
+        <p class="text-center mx-auto items-center flex justify-center text-[#22343D] pb-[50px] font-medium">Problems trying to resolve the conflict between 
+            the two major realms of Classical physics: Newtonian mechanics </p>
+            <div class="flex flex-col sm:flex-row gap-[32px] justify-between">
+                <div class="mb-[30px] border-[1px] md-[150px] rounded-sm border-[#DEDEDE]">
+                    <div class="flex flex-col py-[28px] px-[26px]">
+                        <img class="pb-[16px] w-[100px]" src="./img/stars1.svg" alt="">
+                        <p class="text-[#737373] text-start">Product helps you see how many 
+                            more days you need to work to 
+                            reach your financial goal.</p>
+                            <div class="flex pt-[16px] gap-[14px]">
+                                <img src="./img/avatar1.png" alt="">
+                                <div class="flex flex-col">
+                                    <h3 class="text-[#02897A] text-semibold text-[16px]">Wahid Ari</h3>
+                                    <p>Designer</p>
+                                </div>
+                            </div>
+                    </div>
+                </div>
+                <div class="mb-[30px] border-[1px] rounded-sm border-[#DEDEDE]">
+                    <div class="flex flex-col py-[28px] px-[26px]">
+                        <img class="pb-[16px] w-[100px]" src="./img/stars1.svg" alt="">
+                        <p class="text-[#737373] text-start">Product helps you see how many 
+                            more days you need to work to 
+                            reach your financial goal.</p>
+                            <div class="flex pt-[16px] gap-[14px]">
+                                <img src="./img/avatar1.png" alt="">
+                                <div class="flex flex-col">
+                                    <h3 class="text-[#02897A] text-semibold text-[16px]">Wahid Ari</h3>
+                                    <p>Designer</p>
+                                </div>
+                            </div>
+                    </div>
+                </div>
+                <div class="border-[1px] rounded-sm border-[#DEDEDE]">
+                    <div class="flex flex-col py-[28px] px-[26px]">
+                        <img class="pb-[16px] w-[100px]" src="./img/stars1.svg" alt="">
+                        <p class="text-[#737373] text-start">Product helps you see how many 
+                            more days you need to work to 
+                            reach your financial goal.</p>
+                            <div class="flex pt-[16px] gap-[14px]">
+                                <img src="./img/avatar1.png" alt="">
+                                <div class="flex flex-col">
+                                    <h3 class="text-[#02897A] text-semibold text-[16px]">Wahid Ari</h3>
+                                    <p>Designer</p>
+                                </div>
+                            </div>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-[#02897A] rounded-3xl w-full mx-auto my-[150px]">
+                <div class="flex flex-col-reverse sm:flex-row">
+                    <div class="flex flex-col px-[51px] py-[49px]">
+                      <h2 class="font-semibold text-[32px] text-white">Join 100 Compannies who boost their business with Product</h2>
+                      <button class="cursor-pointer rounded-md bg-white mt-[50px] w-[150px] px-[33px] py-[10px] text-[#02897A] font-semibold text-[20px] mx-auto">Get This</button>
+                    </div>
+                    <img class="text-center items-center" src="./img/join img.png" alt="">
+                </div>
+            </div>
+    </section>
+    <footer class="py-9 px-9 ">
+        <div class="flex flex-col sm:flex-row gap-[32px] justify-between">
+            <div class="flex flex-col">
+                <img class=" w-[160px] sm:w-[130px] pb-[20px] mx-auto md:pb-[25px]" src="./img/logo.svg" alt="">
+                <div class="flex gap-[16px] mx-auto">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="20" cy="20" r="20" fill="#EDFFFC"/>
+                        <path d="M25 10H15C12.2386 10 10 12.2386 10 15V25C10 27.7614 12.2386 30 15 30H25C27.7614 30 30 27.7614 30 25V15C30 12.2386 27.7614 10 25 10Z" stroke="#02897A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M24 19.3698C24.1234 20.2021 23.9812 21.052 23.5937 21.7988C23.2062 22.5456 22.5931 23.1512 21.8416 23.5295C21.0901 23.9077 20.2384 24.0394 19.4077 23.9057C18.5771 23.7721 17.8097 23.3799 17.2148 22.785C16.6199 22.1901 16.2277 21.4227 16.094 20.592C15.9604 19.7614 16.092 18.9097 16.4703 18.1582C16.8485 17.4067 17.4541 16.7936 18.2009 16.4061C18.9477 16.0186 19.7977 15.8764 20.63 15.9998C21.4789 16.1257 22.2648 16.5213 22.8716 17.1281C23.4785 17.735 23.8741 18.5209 24 19.3698Z" stroke="#02897A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M25.5 14.5H25.51" stroke="#02897A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="20" cy="20" r="20" fill="#EDFFFC"/>
+                            <path d="M26 10H23C21.6739 10 20.4021 10.5268 19.4645 11.4645C18.5268 12.4021 18 13.6739 18 15V18H15V22H18V30H22V22H25L26 18H22V15C22 14.7348 22.1054 14.4804 22.2929 14.2929C22.4804 14.1054 22.7348 14 23 14H26V10Z" stroke="#02897A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            
+                            <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="20" cy="20" r="20" fill="#EDFFFC"/>
+                                <path d="M31 11.0101C30.0424 11.6855 28.9821 12.2022 27.86 12.5401C27.2577 11.8476 26.4573 11.3567 25.567 11.134C24.6767 10.9112 23.7395 10.9673 22.8821 11.2945C22.0247 11.6218 21.2884 12.2045 20.773 12.9638C20.2575 13.7231 19.9877 14.6224 20 15.5401V16.5401C18.2426 16.5856 16.5013 16.1959 14.931 15.4055C13.3607 14.6151 12.0103 13.4487 11 12.0101C11 12.0101 7 21.0101 16 25.0101C13.9405 26.408 11.4872 27.109 9 27.0101C18 32.0101 29 27.0101 29 15.5101C28.9991 15.2315 28.9723 14.9537 28.92 14.6801C29.9406 13.6735 30.6608 12.4028 31 11.0101V11.0101Z" stroke="#02897A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>                                
+                </div>
+            </div>
+            <div class="flex flex-col pb-[20px]">
+                <a class="font-medium pt-[20px] text-[20px] text-[#22343D]" href="/">Resource</a>
+                <a class="sm:text-[15px] md:font-normal text-[#22343D] py-[8px]" href="/">About Us</a>
+                <a class="sm:text-[15px] md:font-normal text-[#22343D] py-[8px]" href="/">Blog</a>
+                <a class="sm:text-[15px] md:font-normal text-[#22343D] py-[8px]" href="/">Contact</a>
+                <a class="sm:text-[15px] md:font-normal text-[#22343D] py-[8px]" href="/">FAQ</a>
+            </div>
+            <div class="flex flex-col">
+                <a class="font-medium text-[20px] text-[#22343D]" href="/">Legal Stuff</a>
+                <a class="sm:text-[15px] md:font-normal text-[#22343D] py-[8px]" href="/">Disclaimer</a>
+                <a class="sm:text-[15px] md:font-normal text-[#22343D] py-[8px]" href="/">Financing</a>
+                <a class="sm:text-[15px] md:font-normal text-[#22343D] py-[8px]" href="/">Privacy Policy</a>
+                <a class="sm:text-[15px] pb-[20px] md:font-normal text-[#22343D] py-[8px]" href="/">Terms of Service</a>
+            </div>
+            <div class="flex  flex-col">
+                <h2 class="font-semibold text-[20px] text-[#22343D] pb-[34px] ">knowing you're always on the best energy deal.</h2>
+                <input class="border-[1px] rounded-md border-[#BCD0E5] py-[10px] px-[10px] mb-[21px]" type="text">
+                <button class="cursor-pointer py-[8px] px-[16px] bg-[#02897A] text-white font-bold text-[16px] w-[130px] rounded-md mx-auto">Sign up Now</button>
+            </div>
+        </div>
+        <p class="text-[#22343D] font-normal text-center items-center pt-[30px]">Made With Love By Figmaland All Right Reserved </p>
+    </footer>
+</body>
+</html>
